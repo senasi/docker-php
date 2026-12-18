@@ -1,4 +1,4 @@
-FROM senasi/php:8.2.36
+FROM senasi/php:8.2.37
 
 COPY bin/ /usr/local/bin/
 

@@ -1,8 +1,8 @@
 # https://github.com/nginxinc/docker-nginx/blob/master/mainline/alpine/Dockerfile
 
-FROM senasi/php:8.2.36
+FROM senasi/php:8.2.37
 
-ENV NGINX_VERSION=1.31.9 \
+ENV NGINX_VERSION=1.31.11 \
 	PKG_RELEASE=1
 
 COPY bin/ /usr/local/bin/
